@@ -43,4 +43,25 @@ Listen to short audio previews, test your memory, and compete for high scores th
 * 🧠 Zustand (state management)
 * ⚡ JavaScript (no TypeScript)
 
+
+
+## 📱 Screenshots
+
+### Home Screen
+
+![Home](./assets/screenshots/home.png)
+
+### Game Screen
+
+![Game](./assets/screenshots/game.png)
+
+### Scoreboard
+
+![Loading Game Screen](./assets/screenshots/loading-game.png)
+
+### Settings
+
+![Settings](./assets/screenshots/settings.png)
+
+
 ---
